@@ -1,0 +1,61 @@
+{
+ "tagline": "balcões de serviços públicos",
+ "singular": "Serviço",
+ "fields": {
+  "amenity": "Tipo",
+  "government": "Área",
+  "operator": "Operador",
+  "opening_hours": "Horário",
+  "phone": "Telefone",
+  "website": "Site",
+  "wheelchair": "Acesso em cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ A funcionar",
+  "queue": "⏳ Fila longa",
+  "closed": "🚪 Fechado"
+ },
+ "landing": {
+  "headline": "Onde é o balcão?",
+  "lead": "Câmaras municipais, tribunais e outros serviços públicos na Roménia, tal como no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "⏳",
+    "Fila ou fechado",
+    "Deixa uma nota para o próximo visitante com um toque."
+   ],
+   [
+    "🏛️",
+    "Filtros",
+    "Câmaras municipais, impostos, acesso em cadeira de rodas."
+   ]
+  ],
+  "faq": [
+   [
+    "Que documentos são precisos?",
+    "A aplicação não o indica. Consulta o site oficial da instituição ou liga."
+   ],
+   [
+    "Os horários são fiáveis?",
+    "Não necessariamente. Vêm do OpenStreetMap e podem estar desatualizados. Confirma junto do serviço."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "townhall": "câmara municipal",
+  "courthouse": "tribunal",
+  "tax": "impostos",
+  "register_office": "registo civil",
+  "prefecture": "prefeitura",
+  "social_services": "serviços sociais",
+  "customs": "alfândega"
+ },
+ "filters": {
+  "hall": "🏛️ Câmaras",
+  "tax": "💰 Impostos",
+  "wc": "♿ Acessível"
+ }
+}

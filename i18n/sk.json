@@ -1,0 +1,61 @@
+{
+ "tagline": "priehradky verejných úradov",
+ "singular": "Úrad",
+ "fields": {
+  "amenity": "Typ",
+  "government": "Oblasť",
+  "operator": "Správca",
+  "opening_hours": "Úradné hodiny",
+  "phone": "Telefón",
+  "website": "Web",
+  "wheelchair": "Prístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "queue": "⏳ Dlhý rad",
+  "closed": "🚪 Zatvorené"
+ },
+ "landing": {
+  "headline": "Kde je priehradka?",
+  "lead": "Obecné a mestské úrady, súdy a ďalšie verejné inštitúcie v Rumunsku podľa OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "⏳",
+    "Rad či zatvorené",
+    "Jedným ťuknutím nechaj odkaz ďalšiemu návštevníkovi."
+   ],
+   [
+    "🏛️",
+    "Filtre",
+    "Obecné úrady, dane, prístup na vozíku."
+   ]
+  ],
+  "faq": [
+   [
+    "Aké doklady potrebujem?",
+    "Aplikácia to neuvádza. Pozri na oficiálny web inštitúcie alebo zavolaj."
+   ],
+   [
+    "Sú úradné hodiny spoľahlivé?",
+    "Nie nevyhnutne. Pochádzajú z OpenStreetMap a môžu byť zastarané. Over si ich na úrade."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "townhall": "obecný úrad",
+  "courthouse": "súd",
+  "tax": "dane a poplatky",
+  "register_office": "matrika",
+  "prefecture": "prefektúra",
+  "social_services": "sociálne služby",
+  "customs": "colnica"
+ },
+ "filters": {
+  "hall": "🏛️ Obecné úrady",
+  "tax": "💰 Dane",
+  "wc": "♿ Bezbariérové"
+ }
+}

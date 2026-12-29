@@ -1,0 +1,61 @@
+{
+ "tagline": "giĉetoj de publikaj oficejoj",
+ "singular": "Oficejo",
+ "fields": {
+  "amenity": "Speco",
+  "government": "Fako",
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "website": "Retejo",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "queue": "⏳ Longa vico",
+  "closed": "🚪 Fermita"
+ },
+ "landing": {
+  "headline": "Kie estas la giĉeto?",
+  "lead": "Urbodomoj, tribunaloj kaj aliaj publikaj oficejoj en Rumanio, kiel en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "⏳",
+    "Vico aŭ fermita",
+    "Lasu per unu tuŝo noton por la sekva vizitanto."
+   ],
+   [
+    "🏛️",
+    "Filtriloj",
+    "Urbodomoj, impostoj, rulseĝa aliro."
+   ]
+  ],
+  "faq": [
+   [
+    "Kiujn dokumentojn mi bezonas?",
+    "La aplikaĵo tion ne diras. Kontrolu la oficialan retejon de la institucio aŭ telefonu."
+   ],
+   [
+    "Ĉu la horaroj estas fidindaj?",
+    "Ne nepre. Ili venas el OpenStreetMap kaj povas esti malaktualaj. Konfirmu ĉe la oficejo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "townhall": "urbodomo",
+  "courthouse": "tribunalo",
+  "tax": "impostoj",
+  "register_office": "civila registro",
+  "prefecture": "prefektejo",
+  "social_services": "socialaj servoj",
+  "customs": "dogano"
+ },
+ "filters": {
+  "hall": "🏛️ Urbodomoj",
+  "tax": "💰 Impostoj",
+  "wc": "♿ Alirebla"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "okienka w urzędach",
+ "singular": "Urząd",
+ "fields": {
+  "amenity": "Typ",
+  "government": "Dziedzina",
+  "operator": "Zarządca",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "website": "Strona WWW",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "queue": "⏳ Długa kolejka",
+  "closed": "🚪 Zamknięte"
+ },
+ "landing": {
+  "headline": "Gdzie jest okienko?",
+  "lead": "Urzędy gmin, sądy i inne instytucje publiczne w Rumunii, tak jak w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "⏳",
+    "Kolejka lub zamknięte",
+    "Jednym dotknięciem zostaw wiadomość dla następnej osoby."
+   ],
+   [
+    "🏛️",
+    "Filtry",
+    "Urzędy gmin, podatki, dostęp dla wózków."
+   ]
+  ],
+  "faq": [
+   [
+    "Jakie dokumenty są potrzebne?",
+    "Aplikacja tego nie podaje. Sprawdź oficjalną stronę instytucji lub zadzwoń."
+   ],
+   [
+    "Czy godziny są wiarygodne?",
+    "Niekoniecznie. Pochodzą z OpenStreetMap i mogą być nieaktualne. Potwierdź w urzędzie."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "townhall": "urząd gminy",
+  "courthouse": "sąd",
+  "tax": "podatki",
+  "register_office": "urząd stanu cywilnego",
+  "prefecture": "prefektura",
+  "social_services": "pomoc społeczna",
+  "customs": "urząd celny"
+ },
+ "filters": {
+  "hall": "🏛️ Urzędy gmin",
+  "tax": "💰 Podatki",
+  "wc": "♿ Dostępne"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "sportelet e institucioneve publike",
+ "singular": "Zyrë",
+ "fields": {
+  "amenity": "Lloji",
+  "government": "Fusha",
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "website": "Faqja web",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "queue": "⏳ Radhë e gjatë",
+  "closed": "🚪 Mbyllur"
+ },
+ "landing": {
+  "headline": "Ku është sporteli?",
+  "lead": "Bashki, gjykata dhe zyra të tjera publike në Rumani, siç janë në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "⏳",
+    "Radhë ose mbyllur",
+    "Lër me një prekje një shënim për vizitorin tjetër."
+   ],
+   [
+    "🏛️",
+    "Filtra",
+    "Bashki, taksa, qasje me karrocë."
+   ]
+  ],
+  "faq": [
+   [
+    "Cilat dokumente më duhen?",
+    "Aplikacioni nuk e tregon. Shiko faqen zyrtare të institucionit ose telefono."
+   ],
+   [
+    "A janë oraret të sakta?",
+    "Jo domosdoshmërisht. Vijnë nga OpenStreetMap dhe mund të jenë të vjetruara. Konfirmoji me zyrën."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "townhall": "bashki",
+  "courthouse": "gjykatë",
+  "tax": "taksa",
+  "register_office": "gjendje civile",
+  "prefecture": "prefekturë",
+  "social_services": "shërbime sociale",
+  "customs": "doganë"
+ },
+ "filters": {
+  "hall": "🏛️ Bashki",
+  "tax": "💰 Taksa",
+  "wc": "♿ Me qasje"
+ }
+}

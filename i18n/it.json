@@ -1,0 +1,61 @@
+{
+ "tagline": "sportelli degli uffici pubblici",
+ "singular": "Ufficio",
+ "fields": {
+  "amenity": "Tipo",
+  "government": "Settore",
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "website": "Sito web",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "queue": "⏳ Coda lunga",
+  "closed": "🚪 Chiuso"
+ },
+ "landing": {
+  "headline": "Dov’è lo sportello?",
+  "lead": "Municipi, tribunali e altri uffici pubblici in Romania, come in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "⏳",
+    "Coda o chiuso",
+    "Lascia con un tocco un avviso per chi arriva dopo."
+   ],
+   [
+    "🏛️",
+    "Filtri",
+    "Municipi, tributi, accesso in carrozzina."
+   ]
+  ],
+  "faq": [
+   [
+    "Che documenti mi servono?",
+    "L’app non lo dice. Controlla il sito ufficiale dell’ente o telefona."
+   ],
+   [
+    "Gli orari sono affidabili?",
+    "Non per forza. Vengono da OpenStreetMap e possono essere superati. Chiedi conferma all’ufficio."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "townhall": "municipio",
+  "courthouse": "tribunale",
+  "tax": "tributi",
+  "register_office": "stato civile",
+  "prefecture": "prefettura",
+  "social_services": "servizi sociali",
+  "customs": "dogana"
+ },
+ "filters": {
+  "hall": "🏛️ Municipi",
+  "tax": "💰 Tributi",
+  "wc": "♿ Accessibile"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "ofisur e publikane instituciengere",
+ "singular": "Ofiso",
+ "fields": {
+  "amenity": "Tipo",
+  "government": "Umal",
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "website": "Web-rig",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "queue": "⏳ Lungo śìro",
+  "closed": "🚪 Phandlo"
+ },
+ "landing": {
+  "headline": "Kaj si o ofiso?",
+  "lead": "Primàrie, krisa thaj aver publikane ofisur ande Rumùnia, sar si ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "⏳",
+    "Śìro vaj phandlo",
+    "Muk jekh vorba e avere manuśesqe jekhe pićimnaça."
+   ],
+   [
+    "🏛️",
+    "Filtrur",
+    "Primàrie, takse, aresipen rotenqe skaminesa."
+   ]
+  ],
+  "faq": [
+   [
+    "Save lila trubun manqe?",
+    "I aplikàcia na phenel. Dikh e instituciaqi oficiàlno web-rig vaj akhar."
+   ],
+   [
+    "Śaj paćas o programo?",
+    "Na sagda. Avel andar OpenStreetMap thaj śaj te avel purano. Puć o ofiso."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "townhall": "primària",
+  "courthouse": "kris",
+  "tax": "takse",
+  "register_office": "sivilno registro",
+  "prefecture": "prefektùra",
+  "social_services": "sociàlno aʒutipen",
+  "customs": "vàma"
+ },
+ "filters": {
+  "hall": "🏛️ Primàrie",
+  "tax": "💰 Takse",
+  "wc": "♿ Aresimasqo"
+ }
+}

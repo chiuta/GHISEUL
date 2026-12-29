@@ -1,0 +1,61 @@
+{
+ "tagline": "resmî daire gişeleri",
+ "singular": "Daire",
+ "fields": {
+  "amenity": "Tür",
+  "government": "Alan",
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "website": "Web sitesi",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "queue": "⏳ Uzun kuyruk",
+  "closed": "🚪 Kapalı"
+ },
+ "landing": {
+  "headline": "Gişe nerede?",
+  "lead": "Romanya'daki belediyeler, mahkemeler ve diğer resmî daireler; OpenStreetMap'te olduğu gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "⏳",
+    "Kuyruk ya da kapalı",
+    "Tek dokunuşla sonraki ziyaretçiye not bırak."
+   ],
+   [
+    "🏛️",
+    "Filtreler",
+    "Belediyeler, vergi daireleri, tekerlekli sandalye erişimi."
+   ]
+  ],
+  "faq": [
+   [
+    "Hangi belgeler gerekiyor?",
+    "Uygulama bunu söylemez. Kurumun resmî web sitesine bak ya da ara."
+   ],
+   [
+    "Saatler güvenilir mi?",
+    "Her zaman değil. OpenStreetMap'ten gelir ve eski olabilir. Daireden teyit et."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "townhall": "belediye",
+  "courthouse": "adliye",
+  "tax": "vergi",
+  "register_office": "nüfus müdürlüğü",
+  "prefecture": "valilik",
+  "social_services": "sosyal hizmetler",
+  "customs": "gümrük"
+ },
+ "filters": {
+  "hall": "🏛️ Belediyeler",
+  "tax": "💰 Vergi",
+  "wc": "♿ Erişilebilir"
+ }
+}

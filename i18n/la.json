@@ -1,0 +1,61 @@
+{
+ "tagline": "officia institutionum publicarum",
+ "singular": "Officium",
+ "fields": {
+  "amenity": "Genus",
+  "government": "Provincia",
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "website": "Situs interretialis",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "queue": "⏳ Longus ordo",
+  "closed": "🚪 Clausum"
+ },
+ "landing": {
+  "headline": "Ubi est officium?",
+  "lead": "Curiae, tribunalia et alia officia publica in Romania, ut in OpenStreetMap, cum nuntiis hominum.",
+  "cards": [
+   [
+    "⏳",
+    "Ordo aut clausum",
+    "Proximo visitatori notam uno tactu relinque."
+   ],
+   [
+    "🏛️",
+    "Cribra",
+    "Curiae, vectigalia, aditus sellae rotatili."
+   ]
+  ],
+  "faq": [
+   [
+    "Quae documenta mihi opus sunt?",
+    "Applicatio non dicit. Situm publicum institutionis inspice aut telephona."
+   ],
+   [
+    "Suntne horae certae?",
+    "Non necessario. Ex OpenStreetMap veniunt et obsoletae esse possunt. Apud officium confirma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "townhall": "curia",
+  "courthouse": "tribunal",
+  "tax": "vectigalia",
+  "register_office": "tabularium civile",
+  "prefecture": "praefectura",
+  "social_services": "auxilium sociale",
+  "customs": "portorium"
+ },
+ "filters": {
+  "hall": "🏛️ Curiae",
+  "tax": "💰 Vectigalia",
+  "wc": "♿ Pervium"
+ }
+}

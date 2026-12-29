@@ -1,0 +1,61 @@
+{
+ "tagline": "devlet idareleriniñ pencereleri",
+ "singular": "İdare",
+ "fields": {
+  "amenity": "Çeşit",
+  "government": "Saa",
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Sayt",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "queue": "⏳ Uzun növbet",
+  "closed": "🚪 Qapalı"
+ },
+ "landing": {
+  "headline": "İdare pencereleri qayda?",
+  "lead": "Romaniyada belediyeler, mahkemeler ve diger devlet idareleri, OpenStreetMap'te olğanı kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "⏳",
+    "Növbet yaki qapalı",
+    "Soñraki kelgenge bir basuvnen haber qaldır."
+   ],
+   [
+    "🏛️",
+    "Süzgüçler",
+    "Belediyeler, vergiler, tegerekli kürsünen irişim."
+   ]
+  ],
+  "faq": [
+   [
+    "Angi vesiqalar kerek?",
+    "Programma aytmay. İdareniñ resmiy saytına baq yaki telefon et."
+   ],
+   [
+    "Saatlarğa inanmaq mümkünmi?",
+    "Er vaqıt degil. Olar OpenStreetMap'ten kele ve eskirgen olmaq mümkün. İdareden tasdıqla."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "townhall": "belediye",
+  "courthouse": "mahkeme",
+  "tax": "vergiler",
+  "register_office": "vatandaşlıq allarını qayd etüv",
+  "prefecture": "prefektura",
+  "social_services": "içtimaiy hizmetler",
+  "customs": "gümrük"
+ },
+ "filters": {
+  "hall": "🏛️ Belediyeler",
+  "tax": "💰 Vergiler",
+  "wc": "♿ İrişimli"
+ }
+}

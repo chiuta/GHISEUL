@@ -1,0 +1,61 @@
+{
+ "tagline": "ventanillas de oficinas públicas",
+ "singular": "Oficina",
+ "fields": {
+  "amenity": "Tipo",
+  "government": "Ámbito",
+  "operator": "Gestor",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Web",
+  "wheelchair": "Acceso en silla de ruedas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "queue": "⏳ Mucha cola",
+  "closed": "🚪 Cerrada"
+ },
+ "landing": {
+  "headline": "¿Dónde está la ventanilla?",
+  "lead": "Ayuntamientos, juzgados y otras oficinas públicas de Rumanía, tal como figuran en OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "⏳",
+    "Cola o cerrado",
+    "Deja un aviso para quien venga después con un toque."
+   ],
+   [
+    "🏛️",
+    "Filtros",
+    "Ayuntamientos, impuestos, acceso en silla de ruedas."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Qué documentos necesito?",
+    "La app no lo indica. Consulta la web oficial de la institución o llama."
+   ],
+   [
+    "¿Son fiables los horarios?",
+    "No necesariamente. Vienen de OpenStreetMap y pueden estar desfasados. Confírmalos con la oficina."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "townhall": "ayuntamiento",
+  "courthouse": "juzgado",
+  "tax": "impuestos",
+  "register_office": "registro civil",
+  "prefecture": "prefectura",
+  "social_services": "servicios sociales",
+  "customs": "aduana"
+ },
+ "filters": {
+  "hall": "🏛️ Ayuntamientos",
+  "tax": "💰 Impuestos",
+  "wc": "♿ Accesible"
+ }
+}

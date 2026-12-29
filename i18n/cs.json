@@ -1,0 +1,61 @@
+{
+ "tagline": "přepážky veřejných úřadů",
+ "singular": "Úřad",
+ "fields": {
+  "amenity": "Typ",
+  "government": "Oblast",
+  "operator": "Provozovatel",
+  "opening_hours": "Úřední hodiny",
+  "phone": "Telefon",
+  "website": "Web",
+  "wheelchair": "Přístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "queue": "⏳ Dlouhá fronta",
+  "closed": "🚪 Zavřeno"
+ },
+ "landing": {
+  "headline": "Kde je přepážka?",
+  "lead": "Obecní úřady, soudy a další veřejné úřady v Rumunsku podle OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "⏳",
+    "Fronta nebo zavřeno",
+    "Jedním klepnutím nechte zprávu dalšímu návštěvníkovi."
+   ],
+   [
+    "🏛️",
+    "Filtry",
+    "Obecní úřady, daně, přístup na vozíku."
+   ]
+  ],
+  "faq": [
+   [
+    "Jaké doklady potřebuji?",
+    "To aplikace neříká. Podívejte se na oficiální web instituce nebo zavolejte."
+   ],
+   [
+    "Dá se úředním hodinám věřit?",
+    "Ne nutně. Pocházejí z OpenStreetMap a mohou být zastaralé. Ověřte si je na úřadě."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "townhall": "obecní úřad",
+  "courthouse": "soud",
+  "tax": "daně",
+  "register_office": "matrika",
+  "prefecture": "prefektura",
+  "social_services": "sociální služby",
+  "customs": "celní úřad"
+ },
+ "filters": {
+  "hall": "🏛️ Obecní úřady",
+  "tax": "💰 Daně",
+  "wc": "♿ Bezbariérové"
+ }
+}

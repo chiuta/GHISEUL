@@ -1,0 +1,61 @@
+{
+ "tagline": "公共机构办事窗口",
+ "singular": "机构",
+ "fields": {
+  "amenity": "类型",
+  "government": "领域",
+  "operator": "运营方",
+  "opening_hours": "办公时间",
+  "phone": "电话",
+  "website": "网站",
+  "wheelchair": "轮椅通行"
+ },
+ "reports": {
+  "ok": "✅ 正常办公",
+  "queue": "⏳ 排长队",
+  "closed": "🚪 关门"
+ },
+ "landing": {
+  "headline": "办事窗口在哪里？",
+  "lead": "罗马尼亚的市政厅、法院和其他公共机构（按 OpenStreetMap），附用户报告。",
+  "cards": [
+   [
+    "⏳",
+    "排队或关门",
+    "一键给下一位访客留言。"
+   ],
+   [
+    "🏛️",
+    "筛选",
+    "市政厅、税务、轮椅通行。"
+   ]
+  ],
+  "faq": [
+   [
+    "需要带哪些材料？",
+    "应用不提供。请查看机构官网或打电话咨询。"
+   ],
+   [
+    "办公时间可靠吗？",
+    "未必。数据来自 OpenStreetMap，可能过时。请向机构确认。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "townhall": "市政厅",
+  "courthouse": "法院",
+  "tax": "税务",
+  "register_office": "户籍登记处",
+  "prefecture": "县政府",
+  "social_services": "社会服务",
+  "customs": "海关"
+ },
+ "filters": {
+  "hall": "🏛️ 市政厅",
+  "tax": "💰 税务",
+  "wc": "♿ 无障碍"
+ }
+}

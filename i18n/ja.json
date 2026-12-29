@@ -1,0 +1,61 @@
+{
+ "tagline": "役所の窓口",
+ "singular": "官公庁",
+ "fields": {
+  "amenity": "種類",
+  "government": "分野",
+  "operator": "運営者",
+  "opening_hours": "受付時間",
+  "phone": "電話",
+  "website": "ウェブサイト",
+  "wheelchair": "車椅子対応"
+ },
+ "reports": {
+  "ok": "✅ 受付中",
+  "queue": "⏳ 長い行列",
+  "closed": "🚪 閉まっている"
+ },
+ "landing": {
+  "headline": "窓口はどこ？",
+  "lead": "OpenStreetMapに登録されたルーマニアの市町村役場、裁判所などの公的機関と、利用者の報告。",
+  "cards": [
+   [
+    "⏳",
+    "行列や閉庁",
+    "次に来る人のためにワンタップでお知らせ。"
+   ],
+   [
+    "🏛️",
+    "絞り込み",
+    "役場、税務、車椅子対応。"
+   ]
+  ],
+  "faq": [
+   [
+    "必要な書類は？",
+    "アプリには情報がありません。機関の公式サイトを確認するか電話してください。"
+   ],
+   [
+    "受付時間は正確ですか？",
+    "そうとは限りません。OpenStreetMapの情報で、古い可能性があります。窓口に確認してください。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "はい",
+  "no": "いいえ",
+  "limited": "一部",
+  "townhall": "市町村役場",
+  "courthouse": "裁判所",
+  "tax": "税務",
+  "register_office": "戸籍窓口",
+  "prefecture": "県知事府",
+  "social_services": "福祉サービス",
+  "customs": "税関"
+ },
+ "filters": {
+  "hall": "🏛️ 役場",
+  "tax": "💰 税務",
+  "wc": "♿ 車椅子可"
+ }
+}
