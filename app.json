@@ -7,7 +7,7 @@
   "color": "#4e5b00",
   "data": "https://chiuta.ro/vatra-date/ghiseul/",
   "tag": "vatra-ghiseul",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "fields": {
     "amenity": "Tip",
     "government": "Domeniu",
