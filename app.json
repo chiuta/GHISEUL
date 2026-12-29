@@ -1,0 +1,334 @@
+{
+  "id": "ghiseul",
+  "name": "GHIȘEUL",
+  "tagline": "ghișeele instituțiilor publice",
+  "singular": "Instituție",
+  "icon": "🗂️",
+  "color": "#4e5b00",
+  "data": "https://chiuta.ro/vatra-date/ghiseul/",
+  "tag": "vatra-ghiseul",
+  "version": "0.6.0",
+  "fields": {
+    "amenity": "Tip",
+    "government": "Domeniu",
+    "operator": "Administrator",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "website": "Site",
+    "wheelchair": "Acces cu scaun rulant"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "townhall": "primărie",
+    "courthouse": "instanță",
+    "tax": "taxe și impozite",
+    "register_office": "stare civilă",
+    "prefecture": "prefectură",
+    "social_services": "asistență socială",
+    "customs": "vamă"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "queue": "⏳ Coadă mare",
+    "closed": "🚪 Închis"
+  },
+  "bad": [
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "hall",
+      "tag": "amenity",
+      "value": "townhall",
+      "label": "🏛️ Primării"
+    },
+    {
+      "id": "tax",
+      "tag": "government",
+      "value": "tax",
+      "label": "💰 Taxe"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "public office counters",
+      "singular": "Office",
+      "fields": {
+        "amenity": "Type",
+        "government": "Field",
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "website": "Website",
+        "wheelchair": "Wheelchair access"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "townhall": "town hall",
+        "courthouse": "courthouse",
+        "tax": "taxes",
+        "register_office": "civil registry",
+        "prefecture": "prefecture",
+        "social_services": "social services",
+        "customs": "customs"
+      },
+      "reports": {
+        "ok": "✅ Working",
+        "queue": "⏳ Long queue",
+        "closed": "🚪 Closed"
+      },
+      "filters": {
+        "hall": "🏛️ Town halls",
+        "tax": "💰 Taxes",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "közhivatali ügyfélszolgálatok",
+      "singular": "Hivatal",
+      "fields": {
+        "amenity": "Típus",
+        "government": "Szakterület",
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "website": "Weboldal",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "townhall": "polgármesteri hivatal",
+        "courthouse": "bíróság",
+        "tax": "adóügy",
+        "register_office": "anyakönyv",
+        "prefecture": "prefektúra",
+        "social_services": "szociális ellátás",
+        "customs": "vám"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "queue": "⏳ Hosszú sor",
+        "closed": "🚪 Zárva"
+      },
+      "filters": {
+        "hall": "🏛️ Polgármesteri hivatal",
+        "tax": "💰 Adó",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Schalter öffentlicher Ämter",
+      "singular": "Amt",
+      "fields": {
+        "amenity": "Art",
+        "government": "Bereich",
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "website": "Webseite",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "townhall": "Rathaus",
+        "courthouse": "Gericht",
+        "tax": "Steuern",
+        "register_office": "Standesamt",
+        "prefecture": "Präfektur",
+        "social_services": "Sozialdienste",
+        "customs": "Zoll"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "queue": "⏳ Lange Schlange",
+        "closed": "🚪 Geschlossen"
+      },
+      "filters": {
+        "hall": "🏛️ Rathäuser",
+        "tax": "💰 Steuern",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "guichets des administrations",
+      "singular": "Administration",
+      "fields": {
+        "amenity": "Type",
+        "government": "Domaine",
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "website": "Site web",
+        "wheelchair": "Accès fauteuil"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "townhall": "mairie",
+        "courthouse": "tribunal",
+        "tax": "impôts",
+        "register_office": "état civil",
+        "prefecture": "préfecture",
+        "social_services": "services sociaux",
+        "customs": "douane"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "queue": "⏳ Longue file",
+        "closed": "🚪 Fermé"
+      },
+      "filters": {
+        "hall": "🏛️ Mairies",
+        "tax": "💰 Impôts",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e ghișeul?",
+      "lead": "Primării, instanțe și alte instituții publice din România, așa cum sunt în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "⏳",
+          "Coadă sau închis",
+          "Lași un semn pentru următorul venit, dintr-o apăsare."
+        ],
+        [
+          "🏛️",
+          "Filtre",
+          "Primării, taxe și impozite, acces cu scaun rulant."
+        ]
+      ],
+      "faq": [
+        [
+          "Ce acte îmi trebuie?",
+          "Aplicația nu spune. Verifică pe site-ul oficial al instituției sau sună."
+        ],
+        [
+          "Programul e sigur?",
+          "Nu. Vine din OpenStreetMap și poate fi vechi. Programul cu publicul se confirmă la instituție."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the counter?",
+      "lead": "Town halls, courts and other public offices in Romania, as in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "⏳",
+          "Queue or closed",
+          "Leave a note for the next visitor with one tap."
+        ],
+        [
+          "🏛️",
+          "Filters",
+          "Town halls, taxes, wheelchair access."
+        ]
+      ],
+      "faq": [
+        [
+          "Which documents do I need?",
+          "The app does not say. Check the institution’s official website or call."
+        ],
+        [
+          "Are the hours reliable?",
+          "Not necessarily. They come from OpenStreetMap and may be outdated. Confirm with the office."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol az ügyfélablak?",
+      "lead": "Polgármesteri hivatalok, bíróságok és más közintézmények Romániában az OpenStreetMap szerint.",
+      "cards": [
+        [
+          "⏳",
+          "Sor vagy zárva",
+          "Egy koppintással jelezheted a következőnek."
+        ],
+        [
+          "🏛️",
+          "Szűrők",
+          "Polgármesteri hivatal, adó, akadálymentesség."
+        ]
+      ],
+      "faq": [
+        [
+          "Milyen iratok kellenek?",
+          "Az alkalmazás ezt nem mondja meg. Nézd meg a hivatal weboldalát."
+        ],
+        [
+          "Pontos a nyitvatartás?",
+          "Nem biztos. Elavult lehet, érdeklődj a hivatalnál."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist der Schalter?",
+      "lead": "Rathäuser, Gerichte und andere Ämter in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "⏳",
+          "Schlange oder zu",
+          "Mit einem Tipp dem Nächsten Bescheid geben."
+        ],
+        [
+          "🏛️",
+          "Filter",
+          "Rathäuser, Steuern, Rollstuhlzugang."
+        ]
+      ],
+      "faq": [
+        [
+          "Welche Unterlagen brauche ich?",
+          "Das sagt die App nicht. Siehe die offizielle Webseite des Amtes."
+        ],
+        [
+          "Stimmen die Zeiten?",
+          "Nicht unbedingt. Sie können veraltet sein; beim Amt nachfragen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est le guichet ?",
+      "lead": "Mairies, tribunaux et autres administrations de Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "⏳",
+          "File ou fermé",
+          "Prévenez le suivant d’un geste."
+        ],
+        [
+          "🏛️",
+          "Filtres",
+          "Mairies, impôts, accès fauteuil."
+        ]
+      ],
+      "faq": [
+        [
+          "Quels documents apporter ?",
+          "L’application ne le dit pas. Consultez le site officiel de l’administration."
+        ],
+        [
+          "Les horaires sont-ils fiables ?",
+          "Pas forcément. Ils peuvent être anciens ; confirmez auprès du service."
+        ]
+      ]
+    }
+  }
+}
