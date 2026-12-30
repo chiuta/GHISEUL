@@ -1,0 +1,61 @@
+{
+ "tagline": "quầy tiếp dân",
+ "singular": "Văn phòng",
+ "fields": {
+  "amenity": "Loại",
+  "government": "Lĩnh vực",
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "website": "Trang web",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "queue": "⏳ Xếp hàng lâu",
+  "closed": "🚪 Đã đóng"
+ },
+ "landing": {
+  "headline": "Quầy ở đâu?",
+  "lead": "Tòa thị chính, tòa án và các cơ quan công khác ở Romania, theo OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "⏳",
+    "Đông hoặc đóng",
+    "Để lại ghi chú cho người đến sau bằng một chạm."
+   ],
+   [
+    "🏛️",
+    "Bộ lọc",
+    "Tòa thị chính, thuế, lối cho xe lăn."
+   ]
+  ],
+  "faq": [
+   [
+    "Tôi cần giấy tờ gì?",
+    "Ứng dụng không cho biết. Hãy xem trang chính thức của cơ quan hoặc gọi điện."
+   ],
+   [
+    "Giờ mở cửa có tin được không?",
+    "Chưa chắc. Lấy từ OpenStreetMap nên có thể lỗi thời. Hãy xác nhận với cơ quan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "townhall": "tòa thị chính",
+  "courthouse": "tòa án",
+  "tax": "thuế",
+  "register_office": "hộ tịch",
+  "prefecture": "dinh tỉnh trưởng",
+  "social_services": "dịch vụ xã hội",
+  "customs": "hải quan"
+ },
+ "filters": {
+  "hall": "🏛️ Tòa thị chính",
+  "tax": "💰 Thuế",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
