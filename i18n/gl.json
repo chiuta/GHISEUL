@@ -1,0 +1,61 @@
+{
+ "tagline": "mostradores de oficinas públicas",
+ "singular": "Oficina",
+ "fields": {
+  "amenity": "Tipo",
+  "government": "Ámbito",
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Sitio web",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "queue": "⏳ Cola longa",
+  "closed": "🚪 Pechado"
+ },
+ "landing": {
+  "headline": "Onde está o mostrador?",
+  "lead": "Concellos, xulgados e outras oficinas públicas de Romanía, segundo OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "⏳",
+    "Cola ou pechado",
+    "Deixa cun toque unha nota para a seguinte persoa."
+   ],
+   [
+    "🏛️",
+    "Filtros",
+    "Concellos, impostos, acceso en cadeira de rodas."
+   ]
+  ],
+  "faq": [
+   [
+    "Que documentos preciso?",
+    "A aplicación non o di. Consulta o sitio web oficial da institución ou chama."
+   ],
+   [
+    "Son fiables os horarios?",
+    "Non necesariamente. Veñen de OpenStreetMap e poden estar desactualizados. Confírmao coa oficina."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "townhall": "concello",
+  "courthouse": "xulgado",
+  "tax": "impostos",
+  "register_office": "rexistro civil",
+  "prefecture": "prefectura",
+  "social_services": "servizos sociais",
+  "customs": "alfándega"
+ },
+ "filters": {
+  "hall": "🏛️ Concellos",
+  "tax": "💰 Impostos",
+  "wc": "♿ Accesible"
+ }
+}

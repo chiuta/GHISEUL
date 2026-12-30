@@ -1,0 +1,61 @@
+{
+ "tagline": "gîşeyên saziyên giştî",
+ "singular": "Ofîs",
+ "fields": {
+  "amenity": "Cure",
+  "government": "Qad",
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "website": "Malper",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "queue": "⏳ Dorê dirêj",
+  "closed": "🚪 Girtî"
+ },
+ "landing": {
+  "headline": "Gîşe li ku ye?",
+  "lead": "Li Romanyayê şaredarî, dadgeh û saziyên din ên giştî, wek ku di OpenStreetMap de ne, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "⏳",
+    "Dor an girtî",
+    "Bi tikandinekê ji serdanvanê din re notekê bihêle."
+   ],
+   [
+    "🏛️",
+    "Parzûn",
+    "Şaredarî, bac, gihîştina bi kursiya bi teker."
+   ]
+  ],
+  "faq": [
+   [
+    "Kîjan belge pêwîst in?",
+    "Sepan vê nabêje. Li malpera fermî ya saziyê binêre an telefon bike."
+   ],
+   [
+    "Demjimêr pêbawer in?",
+    "Ne bi mecbûrî. Ew ji OpenStreetMap tên û dibe ku kevn bin. Bi ofîsê piştrast bike."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "townhall": "şaredarî",
+  "courthouse": "dadgeh",
+  "tax": "bac",
+  "register_office": "nifûs",
+  "prefecture": "walîtî",
+  "social_services": "xizmetên civakî",
+  "customs": "gumrik"
+ },
+ "filters": {
+  "hall": "🏛️ Şaredarî",
+  "tax": "💰 Bac",
+  "wc": "♿ Gihîştbar"
+ }
+}

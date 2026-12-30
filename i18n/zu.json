@@ -1,0 +1,61 @@
+{
+ "tagline": "amawindi ezinsizakalo zomphakathi",
+ "singular": "Ihhovisi",
+ "fields": {
+  "amenity": "Uhlobo",
+  "government": "Umkhakha",
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "queue": "⏳ Umugqa omude",
+  "closed": "🚪 Kuvaliwe"
+ },
+ "landing": {
+  "headline": "Likuphi iwindi lezinsizakalo?",
+  "lead": "Amahholo amadolobha, izinkantolo namanye amahhovisi omphakathi eRomania, njengoba enjalo ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "⏳",
+    "Umugqa noma kuvaliwe",
+    "Shiyela isivakashi esilandelayo inothi ngokuthepha kanye."
+   ],
+   [
+    "🏛️",
+    "Izihlungi",
+    "Amahholo amadolobha, intela, ukufinyeleleka ngesihlalo sabakhubazekile."
+   ]
+  ],
+  "faq": [
+   [
+    "Yimiphi imibhalo engiyidingayo?",
+    "I-app ayisho. Hlola iwebhusayithi esemthethweni yesikhungo noma ushaye ucingo."
+   ],
+   [
+    "Ingabe amahora athembekile?",
+    "Akunjalo ngempela. Avela ku-OpenStreetMap futhi kungenzeka aphelelwe yisikhathi. Qinisekisa nehhovisi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "townhall": "ihholo ledolobha",
+  "courthouse": "inkantolo",
+  "tax": "intela",
+  "register_office": "ihhovisi lokubhaliswa kwabantu",
+  "prefecture": "i-prefecture",
+  "social_services": "izinsizakalo zenhlalakahle",
+  "customs": "ezentela yokungenisa izimpahla"
+ },
+ "filters": {
+  "hall": "🏛️ Amahholo amadolobha",
+  "tax": "💰 Intela",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

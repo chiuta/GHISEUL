@@ -1,0 +1,61 @@
+{
+ "tagline": "davlat idoralarining qabul oynalari",
+ "singular": "Idora",
+ "fields": {
+  "amenity": "Turi",
+  "government": "Soha",
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "queue": "⏳ Uzun navbat",
+  "closed": "🚪 Yopiq"
+ },
+ "landing": {
+  "headline": "Qabul oynasi qayerda?",
+  "lead": "Ruminiyadagi hokimliklar, sudlar va boshqa davlat idoralari, OpenStreetMapʼdagidek, hamda odamlar xabarlari.",
+  "cards": [
+   [
+    "⏳",
+    "Navbat yoki yopiq",
+    "Keyingi tashrifchi uchun bir bosishda eslatma qoldiring."
+   ],
+   [
+    "🏛️",
+    "Filtrlar",
+    "Hokimliklar, soliqlar, aravachada kirish."
+   ]
+  ],
+  "faq": [
+   [
+    "Qaysi hujjatlar kerak?",
+    "Ilova buni aytmaydi. Muassasaning rasmiy veb-saytini tekshiring yoki qoʻngʻiroq qiling."
+   ],
+   [
+    "Ish vaqti ishonchlimi?",
+    "Shart emas. Maʼlumotlar OpenStreetMapʼdan olinadi va eskirgan boʻlishi mumkin. Idoradan aniqlab oling."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "townhall": "hokimlik",
+  "courthouse": "sud binosi",
+  "tax": "soliqlar",
+  "register_office": "fuqarolik holati dalolatnomalari boʻlimi",
+  "prefecture": "prefektura",
+  "social_services": "ijtimoiy xizmatlar",
+  "customs": "bojxona"
+ },
+ "filters": {
+  "hall": "🏛️ Hokimliklar",
+  "tax": "💰 Soliqlar",
+  "wc": "♿ Qulay kirish"
+ }
+}

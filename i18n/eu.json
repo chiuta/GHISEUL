@@ -1,0 +1,61 @@
+{
+ "tagline": "administrazioko leihatilak",
+ "singular": "Bulegoa",
+ "fields": {
+  "amenity": "Mota",
+  "government": "Arloa",
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "website": "Webgunea",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "queue": "⏳ Ilara luzea",
+  "closed": "🚪 Itxita"
+ },
+ "landing": {
+  "headline": "Non dago leihatila?",
+  "lead": "Errumaniako udaletxeak, epaitegiak eta beste bulego publikoak, OpenStreetMap-en agertzen diren bezala, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "⏳",
+    "Ilara edo itxita",
+    "Utzi ohar bat hurrengo bisitariarentzat sakatze bakarrarekin."
+   ],
+   [
+    "🏛️",
+    "Iragazkiak",
+    "Udaletxeak, zergak, gurpil-aulkiarentzako sarbidea."
+   ]
+  ],
+  "faq": [
+   [
+    "Zer agiri behar ditut?",
+    "Aplikazioak ez du esaten. Begiratu erakundearen webgune ofiziala edo deitu."
+   ],
+   [
+    "Fidagarriak dira ordutegiak?",
+    "Ez nahitaez. OpenStreetMap-etik datoz eta zaharkituta egon daitezke. Berretsi bulegoarekin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "townhall": "udaletxea",
+  "courthouse": "epaitegia",
+  "tax": "zergak",
+  "register_office": "erregistro zibila",
+  "prefecture": "prefektura",
+  "social_services": "gizarte-zerbitzuak",
+  "customs": "aduana"
+ },
+ "filters": {
+  "hall": "🏛️ Udaletxeak",
+  "tax": "💰 Zergak",
+  "wc": "♿ Irisgarria"
+ }
+}

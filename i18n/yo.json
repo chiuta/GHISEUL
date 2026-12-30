@@ -1,0 +1,61 @@
+{
+ "tagline": "àwọn ojú fèrèsé ọ́fíìsì ìjọba",
+ "singular": "Ọ́fíìsì",
+ "fields": {
+  "amenity": "Irú",
+  "government": "Ẹ̀ka iṣẹ́",
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "queue": "⏳ Ìlà gígùn",
+  "closed": "🚪 Ó ti pa"
+ },
+ "landing": {
+  "headline": "Níbo ni ojú fèrèsé iṣẹ́ náà wà?",
+  "lead": "Àwọn gbọ̀ngàn ìlú, ilé ẹjọ́ àti àwọn ọ́fíìsì ìjọba mìíràn ní Romania, gẹ́gẹ́ bó ṣe wà nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "⏳",
+    "Ìlà tàbí títì pa",
+    "Fi àkíyèsí sílẹ̀ fún ẹni tó ń bọ̀ pẹ̀lú ìtẹ̀ kan."
+   ],
+   [
+    "🏛️",
+    "Àwọn asẹ́",
+    "Gbọ̀ngàn ìlú, owó-orí, ìwọlé fún kẹ̀kẹ́ arọ."
+   ]
+  ],
+  "faq": [
+   [
+    "Àwọn ìwé wo ni mo nílò?",
+    "Áàpù náà kò sọ. Wo ojúlé wẹ́ẹ̀bù ti ilé-iṣẹ́ náà tàbí pè wọ́n."
+   ],
+   [
+    "Ṣé àwọn wákàtí náà ṣeé gbẹ́kẹ̀lé?",
+    "Kì í ṣe dandan. Wọ́n wá láti OpenStreetMap wọ́n sì lè ti pẹ́. Fìdí rẹ̀ múlẹ̀ lọ́dọ̀ ọ́fíìsì náà."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "townhall": "gbọ̀ngàn ìlú",
+  "courthouse": "ilé ẹjọ́",
+  "tax": "owó-orí",
+  "register_office": "ọ́fíìsì ìforúkọsílẹ̀ aráàlú",
+  "prefecture": "ọ́fíìsì prefect",
+  "social_services": "iṣẹ́ ìrànwọ́ àwùjọ",
+  "customs": "aṣọ́bodè"
+ },
+ "filters": {
+  "hall": "🏛️ Àwọn gbọ̀ngàn ìlú",
+  "tax": "💰 Owó-orí",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

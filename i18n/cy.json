@@ -1,0 +1,61 @@
+{
+ "tagline": "cownteri swyddfeydd cyhoeddus",
+ "singular": "Swyddfa",
+ "fields": {
+  "amenity": "Math",
+  "government": "Maes",
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "website": "Gwefan",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "queue": "⏳ Ciw hir",
+  "closed": "🚪 Ar gau"
+ },
+ "landing": {
+  "headline": "Ble mae'r cownter?",
+  "lead": "Neuaddau tref, llysoedd a swyddfeydd cyhoeddus eraill yn Rwmania, fel yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "⏳",
+    "Ciw neu ar gau",
+    "Gadewch nodyn i'r ymwelydd nesaf ag un tap."
+   ],
+   [
+    "🏛️",
+    "Hidlyddion",
+    "Neuaddau tref, trethi, mynediad i gadair olwyn."
+   ]
+  ],
+  "faq": [
+   [
+    "Pa ddogfennau sydd eu hangen arnaf?",
+    "Nid yw'r ap yn dweud. Edrychwch ar wefan swyddogol y sefydliad neu ffoniwch."
+   ],
+   [
+    "Ydy'r oriau'n ddibynadwy?",
+    "Ddim o reidrwydd. Daw'r rhain o OpenStreetMap a gallant fod wedi dyddio. Cadarnhewch gyda'r swyddfa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "townhall": "neuadd y dref",
+  "courthouse": "llys barn",
+  "tax": "trethi",
+  "register_office": "swyddfa gofrestru",
+  "prefecture": "swyddfa'r rhaglaw",
+  "social_services": "gwasanaethau cymdeithasol",
+  "customs": "tollau"
+ },
+ "filters": {
+  "hall": "🏛️ Neuaddau tref",
+  "tax": "💰 Trethi",
+  "wc": "♿ Hygyrch"
+ }
+}

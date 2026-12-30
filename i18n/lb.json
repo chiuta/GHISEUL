@@ -1,0 +1,61 @@
+{
+ "tagline": "Schaltere vun ëffentlechen Ämter",
+ "singular": "Amt",
+ "fields": {
+  "amenity": "Typ",
+  "government": "Beräich",
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "website": "Website",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "queue": "⏳ Laang Schlaang",
+  "closed": "🚪 Zou"
+ },
+ "landing": {
+  "headline": "Wou ass de Schalter?",
+  "lead": "Gemengenhaiser, Geriichter an aner ëffentlech Ämter a Rumänien, wéi an OpenStreetMap, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "⏳",
+    "Schlaang oder zou",
+    "Hannerloosst mat engem Tipp eng Noriicht fir deen nächste Visiteur."
+   ],
+   [
+    "🏛️",
+    "Filteren",
+    "Gemengenhaiser, Steieren, Zougang mam Rollstull."
+   ]
+  ],
+  "faq": [
+   [
+    "Wéi eng Dokumenter brauch ech?",
+    "D'App seet dat net. Kuckt op der offizieller Website vun der Institutioun oder rufft un."
+   ],
+   [
+    "Sinn d'Ëffnungszäiten zouverlässeg?",
+    "Net onbedéngt. Si kommen aus OpenStreetMap a kënnen iwwerholl sinn. Frot beim Amt no."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "townhall": "Gemengenhaus",
+  "courthouse": "Geriicht",
+  "tax": "Steieren",
+  "register_office": "Standesamt",
+  "prefecture": "Präfektur",
+  "social_services": "Sozialservicer",
+  "customs": "Douane"
+ },
+ "filters": {
+  "hall": "🏛️ Gemengenhaiser",
+  "tax": "💰 Steieren",
+  "wc": "♿ Zougänglech"
+ }
+}

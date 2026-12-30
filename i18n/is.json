@@ -1,0 +1,61 @@
+{
+ "tagline": "afgreiðslur opinberra stofnana",
+ "singular": "Skrifstofa",
+ "fields": {
+  "amenity": "Tegund",
+  "government": "Svið",
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "website": "Vefsíða",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "queue": "⏳ Löng biðröð",
+  "closed": "🚪 Lokað"
+ },
+ "landing": {
+  "headline": "Hvar er afgreiðslan?",
+  "lead": "Ráðhús, dómstólar og aðrar opinberar skrifstofur í Rúmeníu, eins og í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "⏳",
+    "Biðröð eða lokað",
+    "Skildu eftir athugasemd fyrir næsta gest með einni snertingu."
+   ],
+   [
+    "🏛️",
+    "Síur",
+    "Ráðhús, skattar, hjólastólaaðgengi."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvaða skjöl þarf ég?",
+    "Appið segir það ekki. Skoðaðu opinbera vefsíðu stofnunarinnar eða hringdu."
+   ],
+   [
+    "Er opnunartíminn áreiðanlegur?",
+    "Ekki endilega. Upplýsingarnar koma úr OpenStreetMap og geta verið úreltar. Fáðu staðfestingu hjá skrifstofunni."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "townhall": "ráðhús",
+  "courthouse": "dómhús",
+  "tax": "skattar",
+  "register_office": "þjóðskrá",
+  "prefecture": "héraðsstjórnarskrifstofa",
+  "social_services": "félagsþjónusta",
+  "customs": "tollur"
+ },
+ "filters": {
+  "hall": "🏛️ Ráðhús",
+  "tax": "💰 Skattar",
+  "wc": "♿ Aðgengilegt"
+ }
+}

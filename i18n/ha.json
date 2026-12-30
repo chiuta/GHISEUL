@@ -1,0 +1,61 @@
+{
+ "tagline": "tagogin ofisoshin gwamnati",
+ "singular": "Ofis",
+ "fields": {
+  "amenity": "Iri",
+  "government": "Fanni",
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "queue": "⏳ Dogon layi",
+  "closed": "🚪 A rufe"
+ },
+ "landing": {
+  "headline": "Ina tagar ofishin take?",
+  "lead": "Ofisoshin gari, kotuna da sauran ofisoshin gwamnati a Romania, kamar yadda suke a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "⏳",
+    "Layi ko a rufe",
+    "Bar wa baƙo na gaba saƙo da dannawa ɗaya."
+   ],
+   [
+    "🏛️",
+    "Matata",
+    "Ofisoshin gari, haraji, shigar keken guragu."
+   ]
+  ],
+  "faq": [
+   [
+    "Wace takarda nake buƙata?",
+    "Manhajar ba ta faɗa. Duba shafin yanar gizon hukumar ko ka kira."
+   ],
+   [
+    "Ana iya dogaro da lokutan aikin?",
+    "Ba lallai ba. Daga OpenStreetMap suke kuma suna iya zama tsofaffi. Tabbatar da ofishin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "townhall": "ofishin gari",
+  "courthouse": "kotu",
+  "tax": "haraji",
+  "register_office": "rajistar haihuwa da aure",
+  "prefecture": "ofishin lardi",
+  "social_services": "ayyukan jin daɗin jama'a",
+  "customs": "kwastam"
+ },
+ "filters": {
+  "hall": "🏛️ Ofisoshin gari",
+  "tax": "💰 Haraji",
+  "wc": "♿ Ana iya shiga"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "dövlət idarələrinin qəbul pəncərələri",
+ "singular": "İdarə",
+ "fields": {
+  "amenity": "Növ",
+  "government": "Sahə",
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "queue": "⏳ Uzun növbə",
+  "closed": "🚪 Bağlıdır"
+ },
+ "landing": {
+  "headline": "Qəbul pəncərəsi haradadır?",
+  "lead": "Rumıniyadakı bələdiyyələr, məhkəmələr və digər dövlət idarələri, OpenStreetMap-də olduğu kimi, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "⏳",
+    "Növbə və ya bağlıdır",
+    "Növbəti ziyarətçi üçün bir toxunuşla qeyd buraxın."
+   ],
+   [
+    "🏛️",
+    "Filtrlər",
+    "Bələdiyyələr, vergilər, əlil arabası ilə giriş."
+   ]
+  ],
+  "faq": [
+   [
+    "Hansı sənədlər lazımdır?",
+    "Tətbiq bunu demir. Qurumun rəsmi saytına baxın və ya zəng edin."
+   ],
+   [
+    "İş saatları etibarlıdırmı?",
+    "Mütləq deyil. Onlar OpenStreetMap-dən götürülür və köhnəlmiş ola bilər. İdarədən təsdiqləyin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "townhall": "bələdiyyə",
+  "courthouse": "məhkəmə binası",
+  "tax": "vergilər",
+  "register_office": "vətəndaşlıq vəziyyəti aktlarının qeydiyyatı",
+  "prefecture": "prefektura",
+  "social_services": "sosial xidmətlər",
+  "customs": "gömrük"
+ },
+ "filters": {
+  "hall": "🏛️ Bələdiyyələr",
+  "tax": "💰 Vergilər",
+  "wc": "♿ Əlçatan"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "daaqadaha xafiisyada dadweynaha",
+ "singular": "Xafiis",
+ "fields": {
+  "amenity": "Nooca",
+  "government": "Qaybta",
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "website": "Mareeg",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "queue": "⏳ Saf dheer",
+  "closed": "🚪 Wuu xiran yahay"
+ },
+ "landing": {
+  "headline": "Xaggee yahay daaqadda adeeggu?",
+  "lead": "Xarumaha degmooyinka, maxkamadaha iyo xafiisyada kale ee dadweynaha Romania, sida ku jirta OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "⏳",
+    "Saf ama xiran",
+    "Hal taabasho farriin ugu reeb booqdaha xiga."
+   ],
+   [
+    "🏛️",
+    "Shaandhooyin",
+    "Xarumaha degmada, canshuuraha, gelitaanka kursiga curyaanka."
+   ]
+  ],
+  "faq": [
+   [
+    "Waa maxay dukumentiyada aan u baahanahay?",
+    "App-ku ma sheego. Eeg mareegta rasmiga ah ee hay'adda ama soo wac."
+   ],
+   [
+    "Saacadaha ma lagu kalsoonaan karaa?",
+    "Daruuri maaha. Waxay ka yimaadaan OpenStreetMap waxaana laga yaabaa inay duugoobeen. Xafiiska ka xaqiiji."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "townhall": "xarunta degmada",
+  "courthouse": "maxkamad",
+  "tax": "canshuuro",
+  "register_office": "diiwaanka shacabka",
+  "prefecture": "maamulka gobolka (prefecture)",
+  "social_services": "adeegyada bulshada",
+  "customs": "kastamka"
+ },
+ "filters": {
+  "hall": "🏛️ Xarumaha degmada",
+  "tax": "💰 Canshuuro",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

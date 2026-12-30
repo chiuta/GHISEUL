@@ -1,0 +1,61 @@
+{
+ "tagline": "šalteri javnih službi",
+ "singular": "Ured",
+ "fields": {
+  "amenity": "Vrsta",
+  "government": "Oblast",
+  "operator": "Operator",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "website": "Web stranica",
+  "wheelchair": "Pristup za invalidska kolica"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "queue": "⏳ Dug red",
+  "closed": "🚪 Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje je šalter?",
+  "lead": "Gradske uprave, sudovi i druge javne službe u Rumuniji, kako su u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "⏳",
+    "Red ili zatvoreno",
+    "Jednim dodirom ostavite napomenu sljedećem posjetiocu."
+   ],
+   [
+    "🏛️",
+    "Filteri",
+    "Gradske uprave, porezi, pristup za invalidska kolica."
+   ]
+  ],
+  "faq": [
+   [
+    "Koji mi dokumenti trebaju?",
+    "Aplikacija to ne navodi. Provjerite službenu web stranicu institucije ili nazovite."
+   ],
+   [
+    "Da li je radno vrijeme pouzdano?",
+    "Ne nužno. Dolazi iz OpenStreetMap i može biti zastarjelo. Potvrdite u uredu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "townhall": "gradska uprava",
+  "courthouse": "sud",
+  "tax": "porezi",
+  "register_office": "matični ured",
+  "prefecture": "prefektura",
+  "social_services": "socijalne službe",
+  "customs": "carina"
+ },
+ "filters": {
+  "hall": "🏛️ Gradske uprave",
+  "tax": "💰 Porezi",
+  "wc": "♿ Pristupačno"
+ }
+}
