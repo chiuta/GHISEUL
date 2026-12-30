@@ -1,0 +1,61 @@
+{
+ "tagline": "kaunter awam",
+ "singular": "Pejabat",
+ "fields": {
+  "amenity": "Jenis",
+  "government": "Bidang",
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "website": "Laman web",
+  "wheelchair": "Akses kerusi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "queue": "⏳ Barisan panjang",
+  "closed": "🚪 Tutup"
+ },
+ "landing": {
+  "headline": "Di mana kaunternya?",
+  "lead": "Dewan bandaran, mahkamah dan institusi awam lain di Romania, menurut OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "⏳",
+    "Sesak atau tutup",
+    "Tinggalkan nota untuk orang seterusnya dengan satu ketikan."
+   ],
+   [
+    "🏛️",
+    "Penapis",
+    "Dewan bandaran, cukai, akses kerusi roda."
+   ]
+  ],
+  "faq": [
+   [
+    "Dokumen apa yang saya perlukan?",
+    "Aplikasi tidak memberitahu. Lihat laman rasmi institusi atau telefon mereka."
+   ],
+   [
+    "Bolehkah waktu operasi dipercayai?",
+    "Tidak semestinya. Ia daripada OpenStreetMap dan mungkin lapuk. Sahkan dengan institusi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "townhall": "dewan bandaran",
+  "courthouse": "mahkamah",
+  "tax": "cukai",
+  "register_office": "pendaftaran sivil",
+  "prefecture": "pejabat prefek",
+  "social_services": "perkhidmatan sosial",
+  "customs": "kastam"
+ },
+ "filters": {
+  "hall": "🏛️ Dewan bandaran",
+  "tax": "💰 Cukai",
+  "wc": "♿ Mudah diakses"
+ }
+}
