@@ -1,0 +1,61 @@
+{
+ "tagline": "madirisha ya ofisi za umma",
+ "singular": "Ofisi",
+ "fields": {
+  "amenity": "Aina",
+  "government": "Sekta",
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "website": "Tovuti",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "✅ Inafanya kazi",
+  "queue": "⏳ Foleni ndefu",
+  "closed": "🚪 Imefungwa"
+ },
+ "landing": {
+  "headline": "Dirisha la huduma liko wapi?",
+  "lead": "Ofisi za manispaa, mahakama na ofisi nyingine za umma nchini Romania, kwa mujibu wa OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "⏳",
+    "Foleni au imefungwa",
+    "Mwachie mgeni anayefuata dokezo kwa mguso mmoja."
+   ],
+   [
+    "🏛️",
+    "Vichujio",
+    "Manispaa, kodi, ufikiaji wa kiti cha magurudumu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ninahitaji nyaraka gani?",
+    "Programu haisemi. Angalia tovuti rasmi ya taasisi au piga simu."
+   ],
+   [
+    "Je, saa hizo zinaaminika?",
+    "Si lazima. Zinatoka OpenStreetMap na huenda zimepitwa na wakati. Thibitisha na ofisi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "townhall": "ofisi ya manispaa",
+  "courthouse": "mahakama",
+  "tax": "kodi",
+  "register_office": "usajili wa raia",
+  "prefecture": "ofisi ya mkoa",
+  "social_services": "huduma za jamii",
+  "customs": "forodha"
+ },
+ "filters": {
+  "hall": "🏛️ Manispaa",
+  "tax": "💰 Kodi",
+  "wc": "♿ Inafikika"
+ }
+}
