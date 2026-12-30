@@ -1,0 +1,61 @@
+{
+ "tagline": "mga bintanilya ng tanggapang pampubliko",
+ "singular": "Tanggapan",
+ "fields": {
+  "amenity": "Uri",
+  "government": "Larangan",
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "website": "Website",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "queue": "⏳ Mahabang pila",
+  "closed": "🚪 Sarado"
+ },
+ "landing": {
+  "headline": "Nasaan ang bintanilya?",
+  "lead": "Mga munisipyo, hukuman at iba pang tanggapang pampubliko sa Romania, gaya ng nasa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "⏳",
+    "Pila o sarado",
+    "Mag-iwan ng tala para sa susunod na bisita sa isang tap."
+   ],
+   [
+    "🏛️",
+    "Mga filter",
+    "Mga munisipyo, buwis, access sa wheelchair."
+   ]
+  ],
+  "faq": [
+   [
+    "Anong mga dokumento ang kailangan ko?",
+    "Hindi sinasabi ng app. Tingnan ang opisyal na website ng institusyon o tumawag."
+   ],
+   [
+    "Maaasahan ba ang mga oras?",
+    "Hindi naman tiyak. Galing ang mga ito sa OpenStreetMap at maaaring luma na. Kumpirmahin sa tanggapan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "townhall": "munisipyo",
+  "courthouse": "hukuman",
+  "tax": "buwis",
+  "register_office": "rehistro sibil",
+  "prefecture": "prepektura",
+  "social_services": "serbisyong panlipunan",
+  "customs": "adwana"
+ },
+ "filters": {
+  "hall": "🏛️ Mga munisipyo",
+  "tax": "💰 Mga buwis",
+  "wc": "♿ Accessible"
+ }
+}
