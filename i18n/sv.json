@@ -1,0 +1,61 @@
+{
+ "tagline": "offentliga expeditioner",
+ "singular": "Kontor",
+ "fields": {
+  "amenity": "Typ",
+  "government": "Område",
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon",
+  "website": "Webbplats",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "queue": "⏳ Lång kö",
+  "closed": "🚪 Stängt"
+ },
+ "landing": {
+  "headline": "Var finns expeditionen?",
+  "lead": "Kommunhus, domstolar och andra offentliga kontor i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "⏳",
+    "Kö eller stängt",
+    "Lämna en notis till nästa besökare med ett tryck."
+   ],
+   [
+    "🏛️",
+    "Filter",
+    "Kommunhus, skatter, rullstolstillgång."
+   ]
+  ],
+  "faq": [
+   [
+    "Vilka handlingar behöver jag?",
+    "Det säger inte appen. Kolla myndighetens officiella webbplats eller ring."
+   ],
+   [
+    "Stämmer öppettiderna?",
+    "Inte nödvändigtvis. De kommer från OpenStreetMap och kan vara inaktuella. Bekräfta med kontoret."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "townhall": "kommunhus",
+  "courthouse": "domstol",
+  "tax": "skatter",
+  "register_office": "folkbokföring",
+  "prefecture": "prefektur",
+  "social_services": "socialtjänst",
+  "customs": "tull"
+ },
+ "filters": {
+  "hall": "🏛️ Kommunhus",
+  "tax": "💰 Skatter",
+  "wc": "♿ Tillgänglig"
+ }
+}

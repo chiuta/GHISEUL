@@ -1,0 +1,61 @@
+{
+ "tagline": "ametiasutuste teenindussaalid",
+ "singular": "Asutus",
+ "fields": {
+  "amenity": "Tüüp",
+  "government": "Valdkond",
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "website": "Veebileht",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "queue": "⏳ Pikk järjekord",
+  "closed": "🚪 Suletud"
+ },
+ "landing": {
+  "headline": "Kus on teenindus?",
+  "lead": "Rumeenia vallamajad, kohtud ja muud ametiasutused OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "⏳",
+    "Järjekord või suletud",
+    "Jäta ühe puudutusega märge järgmisele külastajale."
+   ],
+   [
+    "🏛️",
+    "Filtrid",
+    "Vallamajad, maksud, ratastooliga ligipääs."
+   ]
+  ],
+  "faq": [
+   [
+    "Milliseid dokumente vajan?",
+    "Rakendus seda ei ütle. Vaata asutuse ametlikku veebilehte või helista."
+   ],
+   [
+    "Kas lahtiolekuajad on usaldusväärsed?",
+    "Mitte tingimata. Need pärinevad OpenStreetMapist ja võivad olla aegunud. Kinnita asutusest."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "townhall": "raekoda",
+  "courthouse": "kohus",
+  "tax": "maksud",
+  "register_office": "perekonnaseisuamet",
+  "prefecture": "prefektuur",
+  "social_services": "sotsiaalteenused",
+  "customs": "toll"
+ },
+ "filters": {
+  "hall": "🏛️ Vallamajad",
+  "tax": "💰 Maksud",
+  "wc": "♿ Ligipääsetav"
+ }
+}

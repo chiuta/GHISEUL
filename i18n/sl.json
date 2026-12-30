@@ -1,0 +1,61 @@
+{
+ "tagline": "okenca javnih uradov",
+ "singular": "Urad",
+ "fields": {
+  "amenity": "Vrsta",
+  "government": "Področje",
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "website": "Spletna stran",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "queue": "⏳ Dolga vrsta",
+  "closed": "🚪 Zaprto"
+ },
+ "landing": {
+  "headline": "Kje je okence?",
+  "lead": "Občine, sodišča in drugi uradi v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "⏳",
+    "Vrsta ali zaprto",
+    "Z enim dotikom pustite opombo naslednjemu obiskovalcu."
+   ],
+   [
+    "🏛️",
+    "Filtri",
+    "Občine, davki, dostop z vozičkom."
+   ]
+  ],
+  "faq": [
+   [
+    "Katere dokumente potrebujem?",
+    "Aplikacija tega ne pove. Preverite uradno spletno stran ustanove ali pokličite."
+   ],
+   [
+    "Je delovni čas zanesljiv?",
+    "Ne nujno. Izhajajo iz OpenStreetMap in so lahko zastareli. Preverite pri uradu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "townhall": "občinska stavba",
+  "courthouse": "sodišče",
+  "tax": "davki",
+  "register_office": "matični urad",
+  "prefecture": "prefektura",
+  "social_services": "socialna služba",
+  "customs": "carina"
+ },
+ "filters": {
+  "hall": "🏛️ Občine",
+  "tax": "💰 Davki",
+  "wc": "♿ Dostopno"
+ }
+}

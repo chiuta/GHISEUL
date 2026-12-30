@@ -1,0 +1,61 @@
+{
+ "tagline": "viranomaisten asiakaspalvelut",
+ "singular": "Toimisto",
+ "fields": {
+  "amenity": "Tyyppi",
+  "government": "Ala",
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "website": "Verkkosivu",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "queue": "⏳ Pitkä jono",
+  "closed": "🚪 Suljettu"
+ },
+ "landing": {
+  "headline": "Missä palvelupiste on?",
+  "lead": "Romanian kunnantalot, tuomioistuimet ja muut virastot OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "⏳",
+    "Jono tai suljettu",
+    "Jätä seuraavalle kävijälle viesti yhdellä napautuksella."
+   ],
+   [
+    "🏛️",
+    "Suodattimet",
+    "Kunnantalot, verot, esteettömyys."
+   ]
+  ],
+  "faq": [
+   [
+    "Mitä asiakirjoja tarvitsen?",
+    "Sovellus ei kerro. Katso viraston virallinen sivusto tai soita."
+   ],
+   [
+    "Ovatko aukioloajat luotettavia?",
+    "Ei välttämättä. Ne tulevat OpenStreetMapista ja voivat olla vanhentuneita. Varmista virastosta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "townhall": "kaupungintalo",
+  "courthouse": "oikeustalo",
+  "tax": "verot",
+  "register_office": "väestörekisteri",
+  "prefecture": "prefektuuri",
+  "social_services": "sosiaalipalvelut",
+  "customs": "tulli"
+ },
+ "filters": {
+  "hall": "🏛️ Kunnantalot",
+  "tax": "💰 Verot",
+  "wc": "♿ Esteetön"
+ }
+}

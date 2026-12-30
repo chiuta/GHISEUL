@@ -1,0 +1,61 @@
+{
+ "tagline": "iestāžu apmeklētāju logi",
+ "singular": "Iestāde",
+ "fields": {
+  "amenity": "Tips",
+  "government": "Joma",
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "queue": "⏳ Gara rinda",
+  "closed": "🚪 Slēgts"
+ },
+ "landing": {
+  "headline": "Kur ir pieņemšana?",
+  "lead": "Pašvaldības, tiesas un citas iestādes Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "⏳",
+    "Rinda vai slēgts",
+    "Ar vienu pieskārienu atstāj ziņu nākamajam apmeklētājam."
+   ],
+   [
+    "🏛️",
+    "Filtri",
+    "Pašvaldības, nodokļi, piekļuve ratiņkrēslā."
+   ]
+  ],
+  "faq": [
+   [
+    "Kādi dokumenti vajadzīgi?",
+    "Lietotne to nepasaka. Skaties iestādes oficiālajā vietnē vai zvani."
+   ],
+   [
+    "Vai darba laiks ir uzticams?",
+    "Ne obligāti. Tie ņemti no OpenStreetMap un var būt novecojuši. Pārjautā iestādē."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "townhall": "rātsnams",
+  "courthouse": "tiesa",
+  "tax": "nodokļi",
+  "register_office": "dzimtsarakstu nodaļa",
+  "prefecture": "prefektūra",
+  "social_services": "sociālais dienests",
+  "customs": "muita"
+ },
+ "filters": {
+  "hall": "🏛️ Pašvaldības",
+  "tax": "💰 Nodokļi",
+  "wc": "♿ Pieejams"
+ }
+}

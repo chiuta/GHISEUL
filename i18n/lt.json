@@ -1,0 +1,61 @@
+{
+ "tagline": "įstaigų priimamieji",
+ "singular": "Įstaiga",
+ "fields": {
+  "amenity": "Tipas",
+  "government": "Sritis",
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "website": "Svetainė",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "queue": "⏳ Ilga eilė",
+  "closed": "🚪 Uždaryta"
+ },
+ "landing": {
+  "headline": "Kur priimamasis?",
+  "lead": "Savivaldybės, teismai ir kitos įstaigos Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "⏳",
+    "Eilė ar uždaryta",
+    "Vienu bakstelėjimu palikite pastabą kitam lankytojui."
+   ],
+   [
+    "🏛️",
+    "Filtrai",
+    "Savivaldybės, mokesčiai, prieiga vežimėliui."
+   ]
+  ],
+  "faq": [
+   [
+    "Kokių dokumentų reikia?",
+    "Programėlė to nesako. Žiūrėkite oficialioje įstaigos svetainėje arba skambinkite."
+   ],
+   [
+    "Ar darbo laikas patikimas?",
+    "Nebūtinai. Jie iš OpenStreetMap ir gali būti pasenę. Pasitikslinkite įstaigoje."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "townhall": "rotušė",
+  "courthouse": "teismas",
+  "tax": "mokesčiai",
+  "register_office": "civilinės metrikacijos skyrius",
+  "prefecture": "prefektūra",
+  "social_services": "socialinės paslaugos",
+  "customs": "muitinė"
+ },
+ "filters": {
+  "hall": "🏛️ Savivaldybės",
+  "tax": "💰 Mokesčiai",
+  "wc": "♿ Pritaikyta"
+ }
+}

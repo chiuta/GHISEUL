@@ -1,0 +1,61 @@
+{
+ "tagline": "overheidsloketten",
+ "singular": "Kantoor",
+ "fields": {
+  "amenity": "Type",
+  "government": "Terrein",
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "website": "Website",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "queue": "⏳ Lange rij",
+  "closed": "🚪 Gesloten"
+ },
+ "landing": {
+  "headline": "Waar is het loket?",
+  "lead": "Gemeentehuizen, rechtbanken en andere overheidskantoren in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "⏳",
+    "Rij of gesloten",
+    "Laat met één tik een notitie achter voor de volgende bezoeker."
+   ],
+   [
+    "🏛️",
+    "Filters",
+    "Gemeentehuizen, belastingen, rolstoeltoegang."
+   ]
+  ],
+  "faq": [
+   [
+    "Welke documenten heb ik nodig?",
+    "Dat zegt de app niet. Kijk op de officiële website van de instelling of bel."
+   ],
+   [
+    "Kloppen de openingstijden?",
+    "Niet per se. Ze komen uit OpenStreetMap en kunnen verouderd zijn. Vraag het na bij het kantoor."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "townhall": "gemeentehuis",
+  "courthouse": "rechtbank",
+  "tax": "belastingen",
+  "register_office": "burgerlijke stand",
+  "prefecture": "prefectuur",
+  "social_services": "sociale dienst",
+  "customs": "douane"
+ },
+ "filters": {
+  "hall": "🏛️ Gemeentehuizen",
+  "tax": "💰 Belastingen",
+  "wc": "♿ Toegankelijk"
+ }
+}

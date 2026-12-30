@@ -1,0 +1,61 @@
+{
+ "tagline": "cuntair oifigí poiblí",
+ "singular": "Oifig",
+ "fields": {
+  "amenity": "Cineál",
+  "government": "Réimse",
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "queue": "⏳ Scuaine fhada",
+  "closed": "🚪 Dúnta"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an cuntar?",
+  "lead": "Hallaí baile, cúirteanna agus oifigí poiblí eile sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "⏳",
+    "Scuaine nó dúnta",
+    "Fág nóta don chéad chuairteoir eile le tapáil amháin."
+   ],
+   [
+    "🏛️",
+    "Scagairí",
+    "Hallaí baile, cánacha, rochtain do chathaoir rothaí."
+   ]
+  ],
+  "faq": [
+   [
+    "Cé na cáipéisí atá uaim?",
+    "Ní deir an aip é. Seiceáil suíomh oifigiúil na hinstitiúide nó cuir glaoch."
+   ],
+   [
+    "An bhfuil na huaireanta iontaofa?",
+    "Ní gá. Is ó OpenStreetMap iad agus d’fhéadfadh siad a bheith as dáta. Deimhnigh leis an oifig."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "townhall": "halla baile",
+  "courthouse": "teach cúirte",
+  "tax": "cánacha",
+  "register_office": "clárlann shibhialta",
+  "prefecture": "príomhfheidhmeannacht réigiúnach",
+  "social_services": "seirbhísí sóisialta",
+  "customs": "custaim"
+ },
+ "filters": {
+  "hall": "🏛️ Hallaí baile",
+  "tax": "💰 Cánacha",
+  "wc": "♿ Inrochtana"
+ }
+}

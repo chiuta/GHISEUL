@@ -1,0 +1,61 @@
+{
+ "tagline": "uffiċċji pubbliċi għall-pubbliku",
+ "singular": "Uffiċċju",
+ "fields": {
+  "amenity": "Tip",
+  "government": "Qasam",
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "website": "Sit web",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "queue": "⏳ Kju twil",
+  "closed": "🚪 Magħluq"
+ },
+ "landing": {
+  "headline": "Fejn hu l-bank tas-servizz?",
+  "lead": "Muniċipji, qrati u uffiċċji pubbliċi oħra fir-Rumanija, kif f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "⏳",
+    "Kju jew magħluq",
+    "Ħalli nota lill-viżitatur li jmiss b’tektika waħda."
+   ],
+   [
+    "🏛️",
+    "Filtri",
+    "Muniċipji, taxxi, aċċess bis-siġġu tar-roti."
+   ]
+  ],
+  "faq": [
+   [
+    "Liema dokumenti neħtieġ?",
+    "L-app ma tgħidx. Iċċekkja s-sit uffiċjali tal-istituzzjoni jew ċempel."
+   ],
+   [
+    "Il-ħinijiet affidabbli?",
+    "Mhux bilfors. Jiġu minn OpenStreetMap u jistgħu jkunu skaduti. Ikkonferma mal-uffiċċju."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "townhall": "muniċipju",
+  "courthouse": "qorti",
+  "tax": "taxxi",
+  "register_office": "reġistru ċivili",
+  "prefecture": "prefettura",
+  "social_services": "servizzi soċjali",
+  "customs": "dwana"
+ },
+ "filters": {
+  "hall": "🏛️ Muniċipji",
+  "tax": "💰 Taxxi",
+  "wc": "♿ Aċċessibbli"
+ }
+}

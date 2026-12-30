@@ -1,0 +1,61 @@
+{
+ "tagline": "offentlige skranker",
+ "singular": "Kontor",
+ "fields": {
+  "amenity": "Type",
+  "government": "Område",
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon",
+  "website": "Hjemmeside",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "queue": "⏳ Lang kø",
+  "closed": "🚪 Lukket"
+ },
+ "landing": {
+  "headline": "Hvor er skranken?",
+  "lead": "Rådhuse, domstole og andre offentlige kontorer i Rumænien som i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "⏳",
+    "Kø eller lukket",
+    "Læg en besked til den næste besøgende med ét tryk."
+   ],
+   [
+    "🏛️",
+    "Filtre",
+    "Rådhuse, skat, kørestolsadgang."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvilke dokumenter skal jeg bruge?",
+    "Det siger appen ikke. Tjek institutionens officielle hjemmeside, eller ring."
+   ],
+   [
+    "Er åbningstiderne pålidelige?",
+    "Ikke nødvendigvis. De kommer fra OpenStreetMap og kan være forældede. Få det bekræftet hos kontoret."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "townhall": "rådhus",
+  "courthouse": "domstol",
+  "tax": "skat",
+  "register_office": "folkeregister",
+  "prefecture": "præfektur",
+  "social_services": "socialforvaltning",
+  "customs": "told"
+ },
+ "filters": {
+  "hall": "🏛️ Rådhuse",
+  "tax": "💰 Skat",
+  "wc": "♿ Tilgængelig"
+ }
+}
