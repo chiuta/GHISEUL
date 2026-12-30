@@ -1,0 +1,61 @@
+{
+ "tagline": "finestretes públiques",
+ "singular": "Oficina",
+ "fields": {
+  "amenity": "Tipus",
+  "government": "Àmbit",
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "website": "Lloc web",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "queue": "⏳ Cua llarga",
+  "closed": "🚪 Tancat"
+ },
+ "landing": {
+  "headline": "On és la finestreta?",
+  "lead": "Ajuntaments, jutjats i altres institucions públiques de Romania, segons OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "⏳",
+    "Cua o tancat",
+    "Deixeu una nota per al següent amb un toc."
+   ],
+   [
+    "🏛️",
+    "Filtres",
+    "Ajuntament, impostos, accés amb cadira de rodes."
+   ]
+  ],
+  "faq": [
+   [
+    "Quins documents necessito?",
+    "L'aplicació no ho diu. Consulteu el web oficial de la institució o truqueu-hi."
+   ],
+   [
+    "L'horari és fiable?",
+    "No necessàriament. Ve d'OpenStreetMap i pot estar desactualitzat. Confirmeu-ho amb la institució."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "townhall": "ajuntament",
+  "courthouse": "jutjat",
+  "tax": "impostos",
+  "register_office": "registre civil",
+  "prefecture": "prefectura",
+  "social_services": "serveis socials",
+  "customs": "duanes"
+ },
+ "filters": {
+  "hall": "🏛️ Ajuntament",
+  "tax": "💰 Impostos",
+  "wc": "♿ Accessible"
+ }
+}
